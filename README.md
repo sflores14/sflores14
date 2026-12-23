@@ -1,40 +1,36 @@
 # Hey, I'm Saúl!
 
-![UMD Biochem](https://img.shields.io/badge/UMD%20Biochem-B91F2E?style=flat-square)
-![PhD Candidate](https://img.shields.io/badge/PhD%20Candidate-252525?style=flat-square)
-![Biofilms](https://img.shields.io/badge/Biofilms-8A6500?style=flat-square)
+![UMD Biochemistry](https://img.shields.io/badge/UMD%20Biochemistry-B91F2E?style=flat-square)
+![Structural Biology](https://img.shields.io/badge/Structural%20Biology-252525?style=flat-square)
+![Science Policy](https://img.shields.io/badge/Science%20Policy-8A6500?style=flat-square)
 
-Usually somewhere between a lab bench and my laptop. I study the molecular machinery bacteria use to make polysaccharides and build biofilms.
+I'm a biochemistry Ph.D. candidate at the University of Maryland studying bacterial polysaccharide biosynthesis. My research combines experimental biochemistry, structural biology, molecular modeling, and computational analysis.
+
+I'm also interested in biotechnology, regulatory science, science policy, and applications of AI in scientific research.
 
 [Website](https://sflores14.github.io) | [LinkedIn](https://www.linkedin.com/in/saulfloresjr/) | sflores4[AT]umd.edu
 
-### Things I'm working on
+### Research and computational projects
 
-![Structural Biology](https://img.shields.io/badge/Structural%20Biology-B91F2E?style=flat-square)
-![Molecular Modeling](https://img.shields.io/badge/Molecular%20Modeling-252525?style=flat-square)
-![Biological AI](https://img.shields.io/badge/Biological%20AI-8A6500?style=flat-square)
+- **Bacterial polysaccharide biosynthesis:** investigating the molecular machinery responsible for polysaccharide synthesis and export.
+- [MolStarLinks](https://github.com/sflores14/molstarlinks) — molecular visualization project.
+- [Cloud-Bind](https://github.com/pablo-arantes/Cloud-Bind) — contributing to a cloud-based molecular docking project.
+- Molecular dynamics, protein modeling, and reproducible computational workflows.
 
-- Understanding how bacterial enzymes build and export polysaccharides.
-- Making molecular modeling workflows easier to run and reproduce.
-- Contributing to [Cloud-Bind](https://github.com/pablo-arantes/Cloud-Bind), a cloud-based molecular docking project.
-- Exploring tools for protein modeling and evolutionary analysis.
+### Tools
 
-### A few things in my toolbox
+Python · Jupyter · Google Colab · Linux · Git
 
-![Python](https://img.shields.io/badge/Python-B91F2E?style=flat-square&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-8A6500?style=flat-square&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-252525?style=flat-square&logo=googlecolab&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-B91F2E?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-252525?style=flat-square&logo=git&logoColor=white)
+### Teaching and outreach
 
-If I can get something running, I'll probably give it a try.
+I've taught undergraduate chemistry, biochemistry, and biology at UMD. Through InspiraSTEM in El Salvador, I also teach computational biochemistry in Spanish.
 
-### Beyond the bench
+- [InspiraSTEM 2026 — Bioquímica computacional](https://github.com/sflores14/inspirastem2026-bioquimica-computacional)
 
-![Science Policy](https://img.shields.io/badge/Science%20Policy-B91F2E?style=flat-square)
-![Open Science](https://img.shields.io/badge/Open%20Science-252525?style=flat-square)
-![STEM Mentorship](https://img.shields.io/badge/STEM%20Mentorship-8A6500?style=flat-square)
+### Science policy
 
-I teach computational biochemistry in Spanish through InspiraSTEM in El Salvador and work with fellow scientists on science policy through SNAP and UMD. Here's a [paper we wrote about getting early-career scientists involved in policy](https://doi.org/10.1093/biosci/biag053).
+I work with fellow scientists through SNAP and UMD on science policy and advocacy. I'm particularly interested in research funding, emerging technology governance, and access to scientific training.
 
-Always happy to chat about proteins, open science, cool tools or science policy. Se habla español.
+- [Our paper on early-career scientist engagement in policy](https://doi.org/10.1093/biosci/biag053)
+
+Feel free to reach out in English or Spanish.
